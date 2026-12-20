@@ -22,3 +22,11 @@ venv/
 # Temporary files
 temp/
 tmp/
+# Generated project data
+data/
+
+# Generated CSV files
+data-generator/output/
+
+# Temporary Spark logs
+spark_error.txt
